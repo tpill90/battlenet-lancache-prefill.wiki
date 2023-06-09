@@ -1,0 +1,1 @@
+This wiki has been moved to https://tpill90.github.io/battlenet-lancache-prefill/
